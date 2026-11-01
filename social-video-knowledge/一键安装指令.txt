@@ -1,0 +1,18 @@
+给 DeepSeek Harness、WorkBuddy 或其他具备本地文件及命令工具的智能体：
+
+请解压这个 Windows 技能包，先读取 social-video-knowledge/SKILL.md，
+按 references/compatibility.md 将完整文件夹加载为技能，不只复制入口文件。
+以你实际读取到的 SKILL.md 所在目录解析所有脚本和模板路径。
+你当前使用的模型负责阅读与分析，不另接 DeepSeek 模型服务，不索要模型密钥。
+
+需要视频和抖音功能时，在技能目录执行：
+    py -3 -B scripts/setup_env.py --media --douyin
+也可运行“一键安装(Windows).bat”。只处理字幕/文字可用已有 Python；
+需要独立环境则执行 py -3 -B scripts/setup_env.py --core-only。
+没有 py 命令时用实际 Python 路径；安装失败不要宣称成功。
+
+询问我知识库保存位置，再按 SKILL.md 执行 init、doctor 和导入流程。
+已有知识库先 reindex 预览，确认后才 reindex --apply；不覆盖旧笔记和用户模板。
+先用一条我提供的材料完成 pending → show → 生成 JSON → commit → report。
+如需抖音收藏，再让我本人扫码 login，然后 sync；不要向我索要 Cookie。
+未要求定时就不创建任务。报告实际成功/失败和输出位置，不假装执行。
